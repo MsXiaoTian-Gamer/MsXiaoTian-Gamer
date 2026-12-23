@@ -1,41 +1,33 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-    <img src="./assets/banner.svg" width="100%" alt="MsXiaoTian · Unity &amp; C# Game Developer — Small ideas. Playable worlds." />
+    <img src="./assets/banner.svg" width="100%" alt="PHOSPHOR.SYS — MsXiaoTian · Game Client Developer" />
   </picture>
 </p>
 
-<h1 align="center">Hi, I'm 萌神小天 👋</h1>
-
 <p align="center">
-  <strong>专注游戏客户端开发与底层架构 —— Unity / C# / DOTS (ECS) / Lua 5.4</strong>
+  <a href="https://msxiaotian.top"><img src="./assets/blog.svg" alt="访问技术博客 msxiaotian.top" /></a>&nbsp;
+  <a href="https://github.com/MsXiaoTian-Gamer?tab=repositories"><img src="./assets/code.svg" alt="浏览 GitHub 仓库" /></a>&nbsp;
+  <a href="https://msxiaotian.itch.io/tiny-pet-sand-wars"><img src="./assets/play.svg" alt="在 itch.io 试玩游戏" /></a>&nbsp;
+  <a href="https://www.taptap.cn/user/683054906/works"><img src="./assets/taptap.svg" alt="查看 TapTap 作品" /></a>&nbsp;
+  <a href="mailto:MsXiaoTian@icloud.com"><img src="./assets/contact.svg" alt="邮件联系" /></a>
 </p>
 
 <p align="center">
-  🎓 郑州轻工业大学 &nbsp; · &nbsp; 🎮 Game Client Developer &nbsp; · &nbsp; ⚙️ ECS / Game AI / Engine Tooling
+  <code><a href="#projects">[01] 核心工程</a></code> &nbsp;·&nbsp;
+  <code><a href="#games">[02] 游戏作品</a></code> &nbsp;·&nbsp;
+  <code><a href="#about">[03] 系统档案</a></code> &nbsp;·&nbsp;
+  <code><a href="#toolkit">[04] 技术栈</a></code> &nbsp;·&nbsp;
+  <code><a href="#connect">[05] 传送门</a></code>
 </p>
 
-<p align="center">
-  <a href="https://msxiaotian.top"><img src="./assets/blog.svg" alt="访问我的技术博客 msxiaotian.top" /></a>
-  <a href="https://github.com/MsXiaoTian-Gamer?tab=repositories"><img src="./assets/code.svg" alt="查看我的 GitHub 仓库" /></a>
-  <a href="https://msxiaotian.itch.io/tiny-pet-sand-wars"><img src="./assets/play.svg" alt="在 itch.io 试玩我的游戏" /></a>
-  <a href="https://www.taptap.cn/user/683054906/works"><img src="./assets/taptap.svg" alt="查看我的 TapTap 作品" /></a>
-  <a href="mailto:MsXiaoTian@icloud.com"><img src="./assets/contact.svg" alt="发送邮件联系我" /></a>
-</p>
-
-<p align="center">
-  <a href="#projects">⚙️ 核心工程</a> &nbsp; / &nbsp;
-  <a href="#games">🎮 游戏作品</a> &nbsp; / &nbsp;
-  <a href="#about">👾 技术档案</a> &nbsp; / &nbsp;
-  <a href="#toolkit">🛠️ 技术栈</a> &nbsp; / &nbsp;
-  <a href="#connect">🌱 找到我</a>
-</p>
+---
 
 <a name="projects"></a>
 
-## ⚙️ 01 / 核心工程与开源
+### `01 // CORE ENGINEERING & OPEN SOURCE` · 核心工程与开源
 
-围绕 **ECS 高性能架构**、**游戏 AI（行为树 / 寻路）** 与 **客户端工具链** 持续打磨开源项目与技术实践：
+围绕 **ECS 高性能架构**、**游戏 AI（行为树 / 寻路）** 与 **引擎工具链** 持续打磨开源代码与技术实践：
 
 | 项目 | 技术栈 | 核心亮点 |
 | :--- | :--- | :--- |
@@ -43,28 +35,27 @@
 | [**UnityAiTreaBuild**](https://github.com/MsXiaoTian-Gamer/UnityAiTreaBuild) | `Unity` `C#` `Behavior Tree` `UPM` | 轻量、无外部依赖的 Unity 行为树 AI 插件（`com.trea.behaviortree`）：完整节点生命周期、`Abort` 中断、Blackboard 黑板，支持 Inspector `[SerializeReference]` 与 ScriptableObject 双模式搭建 |
 | [**ECS_Project**](https://github.com/MsXiaoTian-Gamer/ECS_Project) | `Unity 6` `Entities 6.4` `DOTS` `URP` | Unity 6 DOTS/ECS 工程实践：覆盖 Authoring / Baker 数据烘焙、Job System 并行处理、EntityCommandBuffer 安全结构变更与 Sub Scene 管线 |
 | [**PathFinding Visualizer**](https://github.com/MsXiaoTian-Gamer/PathFinding-A-Unity-Grid-Pathfinding-Algorithm-Visualizer) | `Unity 6` `C#` `URP` `Algorithms` | Unity 网格寻路与迷宫生成算法实时可视化 Demo：支持运行时逐帧推进观察搜索扩散过程，直观对比路径与性能表现 |
-| [**PHOSPHOR.SYS 技术博客**](https://msxiaotian.top) | `TypeScript` `CRT Terminal` | 复古 CRT 终端风格个人技术博客（[源码](https://github.com/MsXiaoTian-Gamer/mengshenxiaotian)），持续记录 Unity 客户端开发、底层架构设计与面试笔试复盘 |
+| [**PHOSPHOR.SYS 技术博客**](https://msxiaotian.top) | `TypeScript` `CRT Terminal` | 复古 CRT 终端风格个人技术博客（[源码](https://github.com/MsXiaoTian-Gamer/mengshenxiaotian)），持续沉淀 Unity 客户端开发、底层架构设计与面试笔试复盘 |
 
 <a name="games"></a>
 
-## 🎮 02 / 游戏作品
+### `02 // PLAYABLE BUILD` · 游戏作品
 
 <a href="https://msxiaotian.itch.io/tiny-pet-sand-wars">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="./assets/game-card-light.svg" />
-    <img src="./assets/game-card.svg" width="100%" alt="Tiny Pet Sand Wars · Unity / C# · 点击前往 itch.io（装饰性作品封面，非游戏截图）" />
+    <img src="./assets/game-card.svg" width="100%" alt="Tiny Pet Sand Wars · Unity / C# · 点击前往 itch.io 试玩" />
   </picture>
 </a>
 
-> 一只小宠物，一片沙盒世界，一场趣味对战冒险。
-
-使用 **Unity + C#** 打造，把关于游戏的小想法，一点点变成真实的互动体验。
-
-[**🎮 试玩 Tiny Pet Sand Wars →**](https://msxiaotian.itch.io/tiny-pet-sand-wars) &nbsp; · &nbsp; [**🕹️ 浏览我的 TapTap 作品 →**](https://www.taptap.cn/user/683054906/works)
+<p align="center">
+  <a href="https://msxiaotian.itch.io/tiny-pet-sand-wars"><code>▶ 试玩 Tiny Pet Sand Wars (itch.io)</code></a> &nbsp;·&nbsp;
+  <a href="https://www.taptap.cn/user/683054906/works"><code>↗ 浏览 TapTap 作品页</code></a>
+</p>
 
 <a name="about"></a>
 
-## 👾 03 / 技术档案
+### `03 // SYSTEM SPEC` · 技术档案
 
 ```csharp
 public sealed class MsXiaoTian
@@ -88,9 +79,9 @@ public sealed class MsXiaoTian
 
 <a name="toolkit"></a>
 
-## 🛠️ 04 / 技术栈
+### `04 // TECH STACK` · 技术栈
 
-**引擎与底层架构** <sub> / ENGINE &amp; ARCHITECTURE</sub>
+**`ENGINE & ARCHITECTURE`** <sub>/ 引擎与底层架构</sub>
 
 <p>
   <img src="./assets/unity.svg" alt="Unity" />
@@ -101,7 +92,7 @@ public sealed class MsXiaoTian
   <img src="./assets/urhox.svg" alt="UrhoX" />
 </p>
 
-**工具链与工程协作** <sub> / TOOLCHAIN &amp; WORKFLOW</sub>
+**`TOOLCHAIN & WORKFLOW`** <sub>/ 工具链与工程协作</sub>
 
 <p>
   <img src="./assets/visual-studio.svg" alt="Visual Studio" />
@@ -113,28 +104,19 @@ public sealed class MsXiaoTian
 
 <a name="connect"></a>
 
-## 🌱 05 / 找到我
+### `05 // CONNECT` · 找到我
 
-除了代码仓库，我也在技术博客与游戏平台持续分享工程笔记与可玩作品。
-
-| 平台 | 传送门 |
+| 节点 | 地址 |
 | :--- | :--- |
-| 🖥️ **技术博客** | [msxiaotian.top（PHOSPHOR.SYS）→](https://msxiaotian.top) |
-| 📦 **GitHub** | [浏览开源项目与代码 →](https://github.com/MsXiaoTian-Gamer?tab=repositories) |
-| 🎮 **itch.io** | [试玩我的独立游戏 →](https://msxiaotian.itch.io) |
-| 🕹️ **TapTap** | [探索我的 TapTap 作品 →](https://www.taptap.cn/user/683054906/works) |
-| ✉️ **Email** | [MsXiaoTian@icloud.com](mailto:MsXiaoTian@icloud.com) |
-
----
-
-<p align="center">
-  <strong>Write clean architecture. Build playable worlds.</strong><br />
-  <sub>感谢来访，欢迎交流 Unity 客户端开发、ECS 架构与游戏 AI。 ✨</sub>
-</p>
+| `BLOG` | [**msxiaotian.top — PHOSPHOR.SYS 技术博客 →**](https://msxiaotian.top) |
+| `CODE` | [**GitHub Repositories →**](https://github.com/MsXiaoTian-Gamer?tab=repositories) |
+| `ITCH` | [**itch.io 独立游戏主页 →**](https://msxiaotian.itch.io) |
+| `TAPTAP` | [**TapTap 开发者作品 →**](https://www.taptap.cn/user/683054906/works) |
+| `MAIL` | [**MsXiaoTian@icloud.com**](mailto:MsXiaoTian@icloud.com) |
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
-    <img src="./assets/footer.svg" width="100%" alt="Thanks for playing. See you in the next world." />
+    <img src="./assets/footer.svg" width="100%" alt="PHOSPHOR.SYS — Thanks for visiting." />
   </picture>
 </p>

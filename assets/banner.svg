@@ -1,26 +1,96 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
-  <title id="title">MsXiaoTian — Game Developer</title>
-  <desc id="desc">Purple game developer banner with a pixel heart, game controller, and Unity and C# lettering.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">PHOSPHOR.SYS — MsXiaoTian · Game Client Developer</title>
+  <desc id="desc">Retro CRT phosphor terminal banner for MsXiaoTian, Game Client Developer specializing in Unity, C#, DOTS/ECS, Lua 5.4, and Game AI.</desc>
   <defs>
-    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#111128"/><stop offset="1" stop-color="#24204b"/></linearGradient>
-    <linearGradient id="accent"><stop stop-color="#c4b5fd"/><stop offset="1" stop-color="#818cf8"/></linearGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#c4b5fd" stroke-opacity=".06"/></pattern>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060b09"/>
+      <stop offset="100%" stop-color="#0c1713"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ecfdf5"/>
+      <stop offset="100%" stop-color="#6ee7b7"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#34d399" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="4" y2="0" stroke="#4ade80" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
   </defs>
-  <rect width="1200" height="340" rx="24" fill="url(#bg)"/>
-  <rect width="1200" height="340" rx="24" fill="url(#grid)"/>
-  <circle cx="1070" cy="35" r="220" fill="#8b5cf6" opacity=".08"/>
-  <circle cx="1060" cy="40" r="160" fill="none" stroke="#a78bfa" stroke-opacity=".13"/>
-  <path d="M72 63h12v-12h12v12h12v12H96v12H84V75H72z" fill="#a78bfa"/>
-  <text x="126" y="76" fill="#c4b5fd" font-family="monospace" font-size="16" letter-spacing="4">PLAYER ONE / CREATOR</text>
-  <text x="72" y="157" fill="url(#accent)" font-family="Segoe UI,Arial,sans-serif" font-size="64" font-weight="700">MsXiaoTian</text>
-  <text x="76" y="203" fill="#e2e0f1" font-family="Segoe UI,Arial,sans-serif" font-size="24">Small ideas. Playable worlds.</text>
-  <rect x="76" y="244" width="252" height="36" rx="18" fill="#a78bfa" fill-opacity=".12" stroke="#a78bfa" stroke-opacity=".3"/>
-  <text x="202" y="267" text-anchor="middle" fill="#ddd6fe" font-family="monospace" font-size="14">UNITY · C# · GAME DEV</text>
-  <g transform="translate(852 104)">
-    <path d="M30 22Q34 0 60 0h100q26 0 30 22l30 106q6 26-14 32-13 4-26-12l-30-37H70l-30 37q-13 16-26 12-20-6-14-32z" fill="#16152f" stroke="#a78bfa" stroke-width="4"/>
-    <path d="M51 39h18v20h20v18H69v20H51V77H31V59h20z" fill="#c4b5fd"/>
-    <circle cx="156" cy="50" r="10" fill="#a78bfa"/><circle cx="180" cy="75" r="10" fill="#818cf8"/>
-    <path d="M99 87h22" stroke="#6b648c" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- Terminal Frame -->
+  <rect x="1" y="1" width="1198" height="358" rx="16" fill="url(#bg)" stroke="#1b3a2e" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1198" height="358" rx="16" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="358" rx="16" fill="url(#scan)"/>
+
+  <!-- Window Chrome Bar -->
+  <path d="M17 1h1166a16 16 0 0 1 16 16v27H1V17A16 16 0 0 1 17 1z" fill="#0a1310"/>
+  <line x1="1" y1="44" x2="1199" y2="44" stroke="#1b3a2e" stroke-width="1"/>
+  <circle cx="28" cy="23" r="5.5" fill="#ef4444" opacity="0.85"/>
+  <circle cx="48" cy="23" r="5.5" fill="#f59e0b" opacity="0.85"/>
+  <circle cx="68" cy="23" r="5.5" fill="#22c55e" opacity="0.85"/>
+  <text x="94" y="27" fill="#7aa392" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" letter-spacing="1">PHOSPHOR.SYS // MSXIAOTIAN@GAME-CLIENT:~$</text>
+  <circle cx="1062" cy="23" r="4" fill="#4ade80"/>
+  <text x="1074" y="27" fill="#4ade80" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="600" letter-spacing="1">ONLINE · 60 FPS</text>
+
+  <!-- Left Content: Identity & Positioning -->
+  <text x="54" y="92" fill="#4ade80" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="600" letter-spacing="2">&gt; WHOAMI :: GAME CLIENT DEVELOPER</text>
+
+  <text x="52" y="162" fill="url(#titleGrad)" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="56" font-weight="700" letter-spacing="-1">MsXiaoTian</text>
+  <rect x="394" y="118" width="16" height="46" rx="2" fill="#4ade80" opacity="0.85"/>
+
+  <text x="54" y="204" fill="#ecfdf5" font-family="Segoe UI,PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="20" font-weight="500">专注游戏客户端架构、ECS 高性能框架与游戏 AI 工程实践</text>
+  <text x="54" y="236" fill="#7aa392" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14">Write clean architecture. Build playable worlds.  //  msxiaotian.top</text>
+
+  <!-- Spec Pills -->
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="600">
+    <rect x="54" y="266" width="142" height="32" rx="6" fill="#0f221b" stroke="#22543d"/>
+    <text x="125" y="286" text-anchor="middle" fill="#4ade80">UNITY 6 / DOTS</text>
+
+    <rect x="208" y="266" width="150" height="32" rx="6" fill="#0f221b" stroke="#22543d"/>
+    <text x="283" y="286" text-anchor="middle" fill="#22d3ee">LUA 5.4 / URHOX</text>
+
+    <rect x="370" y="266" width="150" height="32" rx="6" fill="#0f221b" stroke="#22543d"/>
+    <text x="445" y="286" text-anchor="middle" fill="#fbbf24">BEHAVIOR TREE</text>
   </g>
-  <path d="M1100 266h8v-8h8v8h8v8h-8v8h-8v-8h-8z" fill="#818cf8"/>
+
+  <!-- Right Content: ECS / Engine Pipeline Monitor -->
+  <g transform="translate(718 72)">
+    <rect x="0" y="0" width="430" height="246" rx="10" fill="#09120f" stroke="#1e4234" stroke-width="1.2"/>
+    <line x1="0" y1="30" x2="430" y2="30" stroke="#1e4234" stroke-width="1"/>
+    <text x="16" y="20" fill="#7aa392" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" letter-spacing="1.5">RUNTIME://ARCHITECTURE_PIPELINE</text>
+    <text x="374" y="20" fill="#4ade80" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11">0.0 GC</text>
+
+    <!-- Connector Lines -->
+    <path d="M120 82 H164 M266 82 H308 M215 112 V146 M120 176 H164 M266 176 H308" stroke="#4ade80" stroke-width="1.5" stroke-dasharray="4 3" opacity="0.65" fill="none"/>
+
+    <!-- Top Row Nodes -->
+    <rect x="18" y="54" width="102" height="56" rx="6" fill="#0e1e18" stroke="#4ade80" stroke-opacity="0.55"/>
+    <text x="69" y="76" text-anchor="middle" fill="#4ade80" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="700">ENTITY ID</text>
+    <text x="69" y="95" text-anchor="middle" fill="#7aa392" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10">64-bit Gen</text>
+
+    <rect x="164" y="54" width="102" height="56" rx="6" fill="#0e1e18" stroke="#22d3ee" stroke-opacity="0.65"/>
+    <text x="215" y="76" text-anchor="middle" fill="#22d3ee" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="700">STORAGE</text>
+    <text x="215" y="95" text-anchor="middle" fill="#7aa392" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10">SoA/Sparse</text>
+
+    <rect x="308" y="54" width="104" height="56" rx="6" fill="#0e1e18" stroke="#fbbf24" stroke-opacity="0.65"/>
+    <text x="360" y="76" text-anchor="middle" fill="#fbbf24" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="700">SPATIAL</text>
+    <text x="360" y="95" text-anchor="middle" fill="#7aa392" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10">Hash Grid</text>
+
+    <!-- Bottom Row Nodes -->
+    <rect x="18" y="148" width="102" height="56" rx="6" fill="#0e1e18" stroke="#fbbf24" stroke-opacity="0.55"/>
+    <text x="69" y="170" text-anchor="middle" fill="#fbbf24" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="700">GAME AI</text>
+    <text x="69" y="189" text-anchor="middle" fill="#7aa392" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10">BT / A* Path</text>
+
+    <rect x="164" y="148" width="102" height="56" rx="6" fill="#0e1e18" stroke="#4ade80" stroke-opacity="0.65"/>
+    <text x="215" y="170" text-anchor="middle" fill="#4ade80" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="700">JOB / TICK</text>
+    <text x="215" y="189" text-anchor="middle" fill="#7aa392" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10">ECB / Burst</text>
+
+    <rect x="308" y="148" width="104" height="56" rx="6" fill="#0e1e18" stroke="#22d3ee" stroke-opacity="0.55"/>
+    <text x="360" y="170" text-anchor="middle" fill="#22d3ee" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="700">RENDER</text>
+    <text x="360" y="189" text-anchor="middle" fill="#7aa392" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10">URP / 2D·3D</text>
+
+    <!-- Status Bar -->
+    <text x="18" y="230" fill="#7aa392" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11">SYS_READY: [████████████] 100%  ·  ZZULI</text>
+  </g>
 </svg>
